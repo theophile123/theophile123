@@ -1,22 +1,28 @@
-# Salut moi c'est Theophile123 ! 👋
+```html
+<div>
+  <h1>Théophile de Veyrac</h1>
+  <p>📍 Île-de-France, France</p>
+  <p>🛠️ <strong>Projet actuel :</strong> Main & bras robotique articulé (Fusion 360, Arduino, C ++)</p>
+</div>
+```
+### A propos de moi
+J'étudie en seconde année de prépa-intégré à Cy Tech. Je suis intéressé par les nouvelles technologies, notamment la robotique & mécatronique, système embarqué et IA.
 
-### 🚀 À propos de moi
-* 🎓 Je suis actuellement étudiant en prépa intégrée à Cy Tech en maths&info. 
-* 💡 Passionné par les nouvelles technologies comme l'IA et la robotic. 
-* 🌱 En ce moment, je me perfectionne sur une main robotic maison. 
-* - J'aime me lancer dans des projets en groupe qui me passionne, n'hesiter pas à me contacter. 
+---
+
+### Projet en cours
+Je fabrique actuellement une main articulée. Je designe mes pièces sur fusion 360 puis je les imprime en 3D et utilise un Arduino couplé à un PCA pour contrôler la dizaine de servo de moteur. 
 
 ---
 
-### 🛠️ Mon Stack Technique (Ce que j'utilise)
-| Langages | Outils & Frameworks |
-| :--- | :--- |
-| 💻 Python, HTML, CSS, C | 🛠️ VS Code, Git, GitHub |
+### 💻 Code
+- C
+- Python
+- HTML & CSS
 
----
-### Mon dernier projet 
-* Un jeu en C coder avec mon groupe de 3 : *https://github.com/Project-MI-1-A-Flip7-GAME/Projet-MI-A*
 ---
 
 ### 📫 Me contacter
-Linkedin :*www.linkedin.com/in/théophile-de-veyrac-06788426a* 
+[LinkedIn](https://linkedin.com/in/ton-profil)
+
+*dernière mise à jour : décembre 2026*
