@@ -10,9 +10,9 @@ J'étudie en seconde année de prépa-intégré à Cy Tech. Je suis intéressé 
 
 ---
 
-### Projet en cours
+### Projet en cours ⏳
 Je fabrique actuellement une main articulée. Je designe mes pièces sur fusion 360 puis je les imprime en 3D et utilise un Arduino couplé à un PCA pour contrôler la dizaine de servo de moteur. 
-[Main articulée](https://github.com/TonPseudo/nom-du-depot)
+[Main articulée](https://github.com/theophile123/Main-Robot)
 
 <img width="25%" height="1600" alt="v6" src="https://github.com/user-attachments/assets/c418e57a-1b17-4a6b-9e9e-ae92fd8b7db3" />
 
